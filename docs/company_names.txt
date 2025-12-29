@@ -1,0 +1,81 @@
+Spearbit
+OpenZeppelin
+Trail of Bits
+Sigma Prime
+Cyfrin
+MixBytes
+WatchPug
+Zellic
+Halborn
+Hacken
+Secure3
+BlockSec
+OXORIO
+Arbitrary Execution
+Nethermind Security
+Verichains
+SharkTeam
+Hashlock
+Cyberscope
+CertiK
+DeFiSafety
+Solidity Finance
+Sherlock
+SlowMist
+Quantstamp
+ChainSecurity
+Consensys Diligence
+Ackee Blockchain
+Beosin
+ShellBoxes
+Armors
+Blaize.Security
+Code4rena
+KALOS
+Hexens
+Red Team
+PeckShield
+Team Omega
+OtterSec
+Inspex
+Statemind
+Coinspect
+Omniscia
+DeFimoon
+Verilog Solutions
+HashEx
+0xGuard
+RugDog
+MetaTrust Labs
+SmartState
+ChainLight
+Softstack
+Oak Security
+Composable Security
+Pessimistic
+Resonance Security
+yAudit.dev
+QuillAudits
+Salus
+Sub7 Security
+Dedaub
+ScaleBit
+Veridise
+Least Authority
+BlockApex
+Runtime Verification
+Audita
+Guardian
+Monethic
+MoveBit
+TonBit
+CoinFabrik
+Zokyo
+HAKFLOW
+SCV-Security
+0xTeam
+Three Sigma
+BugBlow
+Null Return
+ChainAudits
+Security Research Labs

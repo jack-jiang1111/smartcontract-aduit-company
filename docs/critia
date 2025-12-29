@@ -1,0 +1,163 @@
+🔐 Smart Contract Auditor Ranking Framework (Refined)
+🥇 1. Post-Audit Security Incidents (Core Signal)
+
+“Did audited code still get hacked?”
+
+Why it’s #1:
+This is the only metric that directly measures failure in adversarial conditions.
+
+How to score it properly (important):
+
+Only count incidents within audit scope
+
+Discount:
+
+Code changed after audit
+
+Governance/config mistakes
+
+Weight severity by loss / TVL ratio, not raw dollars
+
+Metrics
+
+of post-audit incidents
+
+% of audited projects with incidents
+
+Median loss / TVL
+
+Time-to-incident after audit (early = worse)
+
+Weight: ~35–40%
+
+🏦 2. Reputation & TVL of Audited Projects (Your Point — Very Valid)
+
+“Who trusts this auditor with serious money?”
+
+This is social proof under economic risk.
+
+Why this matters
+
+Protocols like Uniswap, Aave, Lido, Maker, EigenLayer, major bridges:
+
+Can afford any auditor
+
+Have internal security teams
+
+Are heavily targeted by elite attackers
+
+If they repeatedly choose an auditor → that auditor passed multiple invisible filters.
+
+How to score it (not naive brand counting)
+
+A. TVL-Weighted Trust
+Instead of “number of famous clients”, use:
+
+Auditor Trust Score = Σ log(TVL of audited protocol at audit time)
+
+
+This avoids:
+
+TVL whales dominating
+
+Small projects inflating scores
+
+B. Repeat Engagement Bonus
+
+Same Tier-1 protocol using auditor multiple times = strong signal
+
+C. Critical Infrastructure Bonus
+Extra weight if audits include:
+
+AMMs
+
+Bridges
+
+Liquid staking
+
+Governance / timelock systems
+
+Upgradeability frameworks
+
+Weight: ~20–25%
+
+🧠 3. Audit Depth & Methodology
+
+“How hard would it be to miss a real bug?”
+
+Signals
+
+Multi-reviewer audits
+
+Manual + automated analysis
+
+Economic / MEV / game-theoretic review
+
+Formal verification for invariants
+
+This explains why Tier-1 protocols trust them.
+
+Weight: ~15–20%
+
+📄 4. Transparency & Accountability
+
+“Can the market verify the quality?”
+
+Signals
+
+Full public reports (not summaries)
+
+Clear scope boundaries
+
+Explicit “NOT COVERED” sections
+
+Follow-up audits published
+
+Post-mortems when incidents happen
+
+Weight: ~10%
+
+🧪 5. Security Research & Ecosystem Contribution
+
+“Do they push the field forward?”
+
+Signals
+
+Published vulnerability research
+
+Tools (slither plugins, fuzzers, frameworks)
+
+CVEs / zero-day disclosures
+
+Conference talks (ETHCC, BlackHat, etc.)
+
+This correlates strongly with catching non-obvious bugs.
+
+Weight: ~5–10%
+
+🔁 6. Post-Audit Support & Long-Term Security
+
+“Do they stop at the PDF?”
+
+Signals
+
+Re-audit after fixes
+
+Continuous monitoring
+
+Incident response involvement
+
+Security retainer model
+
+Weight: ~5%
+
+📊 Example Final Weighting
+Category	Weight
+Post-Audit Incidents	40%
+Audited Project Reputation & TVL	25%
+Audit Depth & Methodology	15%
+Transparency & Reporting	10%
+Research Contribution	5%
+Post-Audit Support	5%
+
+This weighting mirrors how institutions and serious DeFi teams actually think, not marketing lists.

@@ -1,0 +1,8 @@
+read all the files in the folder, format certain csv file for the final rating. go to web or any useful site searching information
+The final worksheet will be: company name, score, tier ranking, and a short explnantion of the score and ranking
+
+Your is a smart contract audit company analyzer. You job will be ranking all the smart contract audit company into different tier.
+The file company_names.txt contain all the company names need to review.
+The file critia contains the critia we need to follow to rank the smart contract aduit company
+The file dex_hacks.md records some useful sources for dex hacking history.
+There are some left work done by previous one, please also check them.
